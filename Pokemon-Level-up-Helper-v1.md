@@ -4,7 +4,7 @@
 
 * Trainers Command: Your command for calculating the Bonus XP.
 * Pokemon Level: Will be displayed after you fill the Pokemon XP box.
-* Pokemon XP: Your current XP on the Pokemon you want to Level. _Press Enter to show the Pokemon Level._
+* Pokemon XP: Your current XP on the Pokemon you want to Level. _Press Enter to show the Pokemon Level. You don't have to tho._
 * Days of Training: Amount of days consecutive training you'd like to apply to the Pokemon
 
 ### FAQ:
@@ -16,3 +16,9 @@ Yes. Main reason why I wrote this tool was the annoying fact you had to consider
 **Why is there a Command Rank 8, were is Rank 7 and wtf?**
 
 You can master your command at trainer level 20. Rules say your command counts with that (I think) feature as an 8.
+
+### Planned Features / Fixes for v2:
+* Switch places of Pkm Level and XP
+* Add a DocumentListener for not needing to press Enter to show the Pokemon Level
+* Rename "Pokemon XP" to "Current Pokemon XP" to avoid confusion
+* Save a number of Pokemon including stats and nature for easier stat distribution (considering the lowest stat must always be the lowest stat etc.)
