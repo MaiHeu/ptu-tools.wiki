@@ -1,6 +1,6 @@
 ## Download: [Dropbox](https://www.dropbox.com/s/qla8206f00jg75y/PTU-Tools%20Pokemon%20Level%20Up%21.jar?dl=0)
 
-![](https://i.imgur.com/rqYfMVz.png)
+![](https://i.imgur.com/7SHT0wG.png)
 
 * Trainers Command: Your command for calculating the Bonus XP.
 * Pokemon Level: Will be displayed after you fill the Pokemon XP box.
