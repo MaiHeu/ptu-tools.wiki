@@ -3,8 +3,8 @@
 ![](https://i.imgur.com/7SHT0wG.png)
 
 * Trainers Command: Your command for calculating the Bonus XP.
-* Trainer of Champions: Click this if you have the feature for getting 5 more XP each training day
-* Pokemon XP: Your current XP on the Pokemon you want to level.
+* Trainer of Champions: Click this if you have the feature for getting 5 more XP each day
+* Pokemon XP: Your current XP on the Pokemon you want to level. The program may hang for a second if you fill it out the first time
 * Pokemon Level: Will be displayed after you fill the Pokemon XP box.
 * Days of Training: Amount of days consecutive training you'd like to apply to the Pokemon
 
